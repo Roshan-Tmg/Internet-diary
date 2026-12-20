@@ -1,0 +1,86 @@
+daraz.com.np
+HTTP/2 301 
+date: Sun, 20 Dec 2026 15:37:02 GMT
+content-type: text/html
+content-length: 239
+location: https://www.daraz.com.np/
+x-frame-options: SAMEORIGIN
+x-content-type-options: nosniff
+content-security-policy: default-src 'self' *.daraz.com.np *.slatic.net *.lazcdn.com *.alicdn.com
+x-permitted-cross-domain-policies: master-only
+referrer-policy: no-referrer-when-downgrade
+server: Tengine/Aserver
+eagleeye-traceid: 21010b7817977810227196900e1f17
+strict-transport-security: max-age=31536000
+timing-allow-origin: *
+
+
+
+youtube.com
+HTTP/2 301 
+date: Sun, 20 Dec 2026 15:39:06 GMT
+content-type: text/html
+content-length: 239
+location: https://www.daraz.com.np/
+x-frame-options: SAMEORIGIN
+x-content-type-options: nosniff
+content-security-policy: default-src 'self' *.daraz.com.np *.slatic.net *.lazcdn.com *.alicdn.com
+x-permitted-cross-domain-policies: master-only
+referrer-policy: no-referrer-when-downgrade
+server: Tengine/Aserver
+eagleeye-traceid: 21010b7d17977811460002913ed5fc
+strict-transport-security: max-age=31536000
+timing-allow-origin: *
+
+
+
+
+reddit.com
+HTTP/2 301 
+date: Sun, 20 Dec 2026 15:39:39 GMT
+content-type: text/html
+content-length: 239
+location: https://www.daraz.com.np/
+x-frame-options: SAMEORIGIN
+x-content-type-options: nosniff
+content-security-policy: default-src 'self' *.daraz.com.np *.slatic.net *.lazcdn.com *.alicdn.com
+x-permitted-cross-domain-policies: master-only
+referrer-policy: no-referrer-when-downgrade
+server: Tengine/Aserver
+eagleeye-traceid: 21010c8d17977811799912022e83e4
+strict-transport-security: max-age=31536000
+timing-allow-origin: *
+
+
+hamropatro.com
+HTTP/2 301 
+date: Sun, 20 Dec 2026 15:39:57 GMT
+content-type: text/html
+content-length: 239
+location: https://www.daraz.com.np/
+x-frame-options: SAMEORIGIN
+x-content-type-options: nosniff
+content-security-policy: default-src 'self' *.daraz.com.np *.slatic.net *.lazcdn.com *.alicdn.com
+x-permitted-cross-domain-policies: master-only
+referrer-policy: no-referrer-when-downgrade
+server: Tengine/Aserver
+eagleeye-traceid: 2101409017977811973386082ef10d
+strict-transport-security: max-age=31536000
+timing-allow-origin: *
+
+chatgpt.com
+HTTP/2 301 
+date: Sun, 20 Dec 2026 15:40:12 GMT
+content-type: text/html
+content-length: 239
+location: https://www.daraz.com.np/
+x-frame-options: SAMEORIGIN
+x-content-type-options: nosniff
+content-security-policy: default-src 'self' *.daraz.com.np *.slatic.net *.lazcdn.com *.alicdn.com
+x-permitted-cross-domain-policies: master-only
+referrer-policy: no-referrer-when-downgrade
+server: Tengine/Aserver
+eagleeye-traceid: 2101442a17977812120482385e9f63
+strict-transport-security: max-age=31536000
+timing-allow-origin: *
+
