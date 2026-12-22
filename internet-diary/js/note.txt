@@ -1,0 +1,5 @@
+First i try to do by the same logic as hello.js but as i used 2 array to connect it index to get the result i wnant 
+it become challenging.
+Then i decide to create a new const the have both satus code and wahat means and used a function to call it.
+During creating a function i crated a new const message that use the const satusMessage and it gets the code the is given 
+by fubction also.
