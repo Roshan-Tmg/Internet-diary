@@ -42,3 +42,8 @@ Q3. The hardest part was when i am using gitbash for commands to execute those d
 i have to reconfigure ubuntu wsl and insall all the needed module for it to work. I also face a problem when trying to 
 push my work to github as in clas we have set SSH auth but to create it i use gitbash and i move to wsl i dont know that
 i need to create a new private SSH key to push my files to github.
+
+Conclusion:
+During Week 1, I learned how DNS works, how to inspect HTTP
+headers and how to use curl to communicate with websites.
+I also learned how to manage my work using Git and GitHub.
