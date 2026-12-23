@@ -1,0 +1,89 @@
+Daraz
+{
+  "ip": "47.246.167.152",
+  "city": "Singapore",
+  "region": "Singapore",
+  "country": "SG",
+  "loc": "1.2897,103.8501",
+  "org": "AS45102 Alibaba (US) Technology Co., Ltd.",
+  "postal": "018989",
+  "timezone": "Asia/Singapore",
+  "readme": "https://ipinfo.io/missingauth"
+}
+
+Kantipur
+{
+  "ip": "104.21.69.242",
+  "city": "San Francisco",
+  "region": "California",
+  "country": "US",
+  "loc": "37.7621,-122.3971",
+  "org": "AS13335 Cloudflare, Inc.",
+  "postal": "94107",
+  "timezone": "America/Los_Angeles",
+  "readme": "https://ipinfo.io/missingauth",
+  "anycast": true
+}
+Google
+{
+  "ip": "192.178.158.101",
+  "hostname": "lcdels-in-f101.1e100.net",
+  "city": "Mountain View",
+  "region": "California",
+  "country": "US",
+  "loc": "38.0088,-122.1175",
+  "org": "AS15169 Google LLC",
+  "postal": "94043",
+  "timezone": "America/Los_Angeles",
+  "readme": "https://ipinfo.io/missingauth",
+  "anycast": true
+}
+GitHub
+{
+  "ip": "20.6.7.17",
+  "city": "Singapore",
+  "region": "Singapore",
+  "country": "SG",
+  "loc": "1.2897,103.8501",
+  "org": "AS8075 Microsoft Corporation",
+  "postal": "018989",
+  "timezone": "Asia/Singapore",
+  "readme": "https://ipinfo.io/missingauth"
+}
+wikipedia
+{
+  "ip": "103.102.166.224",
+  "hostname": "text-lb.eqsin.wikimedia.org",
+  "city": "Singapore",
+  "region": "Singapore",
+  "country": "SG",
+  "loc": "1.2897,103.8501",
+  "org": "AS14907 Wikimedia Foundation Inc.",
+  "postal": "018989",
+  "timezone": "Asia/Singapore",
+  "readme": "https://ipinfo.io/missingauth"
+}
+
+1. Those nepali site surprise me the most as they are not hosted on our country but hosted
+on us or Singapore and different org also.
+
+2. Those neplai sites are answering from different location because they use CDN.
+CDN is a network of sever that is distributed across differnt geofraphical location so that 
+it can help deliver website content faster to user.
+As we can see darz use Singapore server without cdn it would need to travel any request to Singapore
+so, to access content faster it use cdn and it gives approriate server that is near like indai.
+
+3.
+daraz 
+server: Tengine/Aserver
+Kantipur
+server: cloudflare
+google
+server: gws
+github
+server: github.com
+wikipedia.org
+server: mw-web.eqiad.main-64bc6d7cd-952xg
+
+by looking at the serever i can see that daraz use a chinise sever less popular server like cloudflare which many uses.
+those big orginization mainly use therur own server as shown in header of those pages.

@@ -1,0 +1,44 @@
+daraz.com.np
+47.246.167.168
+47.246.174.148
+47.246.167.152
+47.246.174.23
+HTTP/2 301
+content-type: text/html => it tells what type of content the server returned like HTML or JSON
+
+ekantipur.com
+104.21.69.242
+172.67.215.205
+HTTP/2 200 
+server: cloudflare => it helps us to know the information about the servere software.
+
+google.com
+192.178.158.101
+192.178.158.113
+192.178.158.102
+192.178.158.100
+192.178.158.139
+192.178.158.138
+HTTP/2 301
+location: https://www.google.com/ => it shows that the url to which the client should redirect.
+
+github.com
+20.6.7.17
+HTTP/2 200
+cache-control: max-age=0, private, must-revalidate => It tells borwser and cashes that how to handle stored response.
+
+wikipedia.org
+103.102.166.224
+HTTP/2 301
+content-length: 274 => it tells the response body size in bytes.
+
+Q1. daraz, ekantipur and github website gave me many ip address because i think those website use many servers to haldle taffic 
+so if only one server used then it can crash or slow down the system.
+
+Q2. daraz, github and wikipedia website dont give me 200 status code but it gave status code 301 which means that the requested page
+had been moved to new url or another url.
+
+Q3. The hardest part was when i am using gitbash for commands to execute those dig command but is show error so 
+i have to reconfigure ubuntu wsl and insall all the needed module for it to work. I also face a problem when trying to 
+push my work to github as in clas we have set SSH auth but to create it i use gitbash and i move to wsl i dont know that
+i need to create a new private SSH key to push my files to github.

@@ -1,6 +1,6 @@
 daraz.com.np
 HTTP/2 301 
-date: Sun, 20 Dec 2026 15:37:02 GMT
+date: Wed, 23 Dec 2026 11:51:39 GMT
 content-type: text/html
 content-length: 239
 location: https://www.daraz.com.np/
@@ -10,77 +10,82 @@ content-security-policy: default-src 'self' *.daraz.com.np *.slatic.net *.lazcdn
 x-permitted-cross-domain-policies: master-only
 referrer-policy: no-referrer-when-downgrade
 server: Tengine/Aserver
-eagleeye-traceid: 21010b7817977810227196900e1f17
+eagleeye-traceid: 2140e85217980266991386439e2e7f
 strict-transport-security: max-age=31536000
 timing-allow-origin: *
 
+ekantipur.com
+HTTP/2 200 
+date: Wed, 23 Dec 2026 11:51:55 GMT
+content-type: text/html; charset=UTF-8
+server: cloudflare
+cache-control: public, must-revalidate, proxy-revalidate
+last-modified: Wed, 23 Dec 2026 17:35:06 +0545 GMT
+expires: Wed, 23 Dec 2026 11:52:55 GMT
+x-webnode: webnode3-181
+cf-cache-status: DYNAMIC
+report-to: {"group":"cf-nel","max_age":604800,"endpoints":[{"url":"https://b.nel.cloudflare.com/report?s=v2%3AtLCsYcwJUsaIsJeN6K8siIADyhp6BSYjsNPk%2BqeTbLIt21SorJvoRhLesC2BdAX3IXX86MfqWAZUOM%2FnBdKf6A34S8iyPEiPlYkqRTcbosWeYLjlXUARV8DASI1jf03R"}]}
+nel: {"report_to":"cf-nel","success_fraction":0.0,"max_age":604800}
+cf-ray: a6e72838bdbc98d6-KTM
+alt-svc: h3=":443"; ma=86400
 
-
-youtube.com
+google.com
 HTTP/2 301 
-date: Sun, 20 Dec 2026 15:39:06 GMT
-content-type: text/html
-content-length: 239
-location: https://www.daraz.com.np/
+location: https://www.google.com/
+content-type: text/html; charset=UTF-8
+content-security-policy-report-only: object-src 'none';base-uri 'self';script-src 'nonce-fKNuKEihuZq8lxxXQKT7mQ' 'strict-dynamic' 'report-sample' 'unsafe-eval' 'unsafe-inline' https: http:;report-uri https://csp.withgoogle.com/csp/gws/other-hp
+date: Wed, 23 Dec 2026 11:52:12 GMT
+expires: Fri, 22 Jan 2027 11:52:12 GMT
+cache-control: public, max-age=2592000
+server: gws
+content-length: 220
+x-xss-protection: 0
 x-frame-options: SAMEORIGIN
+alt-svc: h3=":443"; ma=2592000,h3-29=":443"; ma=2592000
+
+github.com
+HTTP/2 200 
+date: Wed, 23 Dec 2026 11:52:27 GMT
+content-type: text/html; charset=utf-8
+vary: X-PJAX, X-PJAX-Container, Turbo-Visit, Turbo-Frame, X-Requested-With, X-GitHub-Client-Version, Accept-Language, Accept, Sec-Fetch-Site,Accept-Encoding, Accept, X-Requested-With
+content-language: en-US
+etag: W/"6263cdd46daa994e53446a0dd3facd5f"
+cache-control: max-age=0, private, must-revalidate
+strict-transport-security: max-age=31536000; includeSubdomains; preload
+x-frame-options: deny
 x-content-type-options: nosniff
-content-security-policy: default-src 'self' *.daraz.com.np *.slatic.net *.lazcdn.com *.alicdn.com
-x-permitted-cross-domain-policies: master-only
-referrer-policy: no-referrer-when-downgrade
-server: Tengine/Aserver
-eagleeye-traceid: 21010b7d17977811460002913ed5fc
-strict-transport-security: max-age=31536000
-timing-allow-origin: *
+x-xss-protection: 0
+referrer-policy: origin-when-cross-origin, strict-origin-when-cross-origin
+content-security-policy: default-src 'none'; base-uri 'self'; child-src github.githubassets.com github.com/assets-cdn/worker/ github.com/assets/ gist.github.com/assets-cdn/worker/; connect-src 'self' uploads.github.com www.githubstatus.com collector.github.com raw.githubusercontent.com api.github.com github-cloud.s3.amazonaws.com github-production-repository-file-5c1aeb.s3.amazonaws.com github-production-upload-manifest-file-7fdce7.s3.amazonaws.com github-production-user-asset-6210df.s3.amazonaws.com *.rel.tunnels.api.visualstudio.com wss://*.rel.tunnels.api.visualstudio.com github.githubassets.com objects-origin.githubusercontent.com copilot-proxy.githubusercontent.com proxy.individual.githubcopilot.com proxy.business.githubcopilot.com proxy.enterprise.githubcopilot.com *.actions.githubusercontent.com wss://*.actions.githubusercontent.com productionresultssa0.blob.core.windows.net productionresultssa1.blob.core.windows.net productionresultssa2.blob.core.windows.net productionresultssa3.blob.core.windows.net productionresultssa4.blob.core.windows.net productionresultssa5.blob.core.windows.net productionresultssa6.blob.core.windows.net productionresultssa7.blob.core.windows.net productionresultssa8.blob.core.windows.net productionresultssa9.blob.core.windows.net productionresultssa10.blob.core.windows.net productionresultssa11.blob.core.windows.net productionresultssa12.blob.core.windows.net productionresultssa13.blob.core.windows.net productionresultssa14.blob.core.windows.net productionresultssa15.blob.core.windows.net productionresultssa16.blob.core.windows.net productionresultssa17.blob.core.windows.net productionresultssa18.blob.core.windows.net productionresultssa19.blob.core.windows.net productionresultssa30.blob.core.windows.net productionresultssa31.blob.core.windows.net productionresultssa32.blob.core.windows.net github-production-repository-image-32fea6.s3.amazonaws.com github-production-release-asset-2e65be.s3.amazonaws.com insights.github.com wss://alive.github.com wss://alive-staging.github.com api.githubcopilot.com api.individual.githubcopilot.com api.business.githubcopilot.com api.enterprise.githubcopilot.com wss://*.wps.githubcopilot.com wss://production-copilot-host.webpubsub.azure.com wss://production-copilot-host-centralus.webpubsub.azure.com wss://production-copilot-host-centralus-02.webpubsub.azure.com wss://production-copilot-host-westus.webpubsub.azure.com wss://production-copilot-host-westus3.webpubsub.azure.com wss://production-copilot-host-eastasia.webpubsub.azure.com wss://production-copilot-host-austriaeast.webpubsub.azure.com api.github.com/cmc_internal/api/ edge.fullstory.com rs.fullstory.com browser.events.data.microsoft.com; font-src github.githubassets.com; form-action 'self' github.com gist.github.com copilot-workspace.githubnext.com objects-origin.githubusercontent.com; frame-ancestors 'none'; frame-src viewscreen.githubusercontent.com notebooks.githubusercontent.com www.youtube-nocookie.com; img-src 'self' data: blob: github.githubassets.com media.githubusercontent.com camo.githubusercontent.com identicons.github.com avatars.githubusercontent.com private-avatars.githubusercontent.com github-cloud.s3.amazonaws.com objects.githubusercontent.com release-assets.githubusercontent.com secured-user-images.githubusercontent.com user-images.githubusercontent.com private-user-images.githubusercontent.com opengraph.githubassets.com repository-images.githubusercontent.com marketplace-screenshots.githubusercontent.com copilotprodattachments.blob.core.windows.net/github-production-copilot-attachments/ github-production-user-asset-6210df.s3.amazonaws.com customer-stories-feed.github.com spotlights-feed.github.com explore-feed.github.com *.googleusercontent.com objects-origin.githubusercontent.com *.githubusercontent.com images.ctfassets.net/8aevphvgewt8/; manifest-src 'self'; media-src github.com user-images.githubusercontent.com secured-user-images.githubusercontent.com private-user-images.githubusercontent.com github-production-user-asset-6210df.s3.amazonaws.com gist.github.com github.githubassets.com assets.ctfassets.net/8aevphvgewt8/ videos.ctfassets.net/8aevphvgewt8/; script-src github.githubassets.com 'sha256-YhFYruvkkfW52o9EBjlS3x2QgPtONEmoOCQPsxjW2ps='; style-src 'unsafe-inline' github.githubassets.com; upgrade-insecure-requests; worker-src github.githubassets.com github.com/assets-cdn/worker/ github.com/assets/ gist.github.com/assets-cdn/worker/
+server: github.com
+accept-ranges: bytes
+set-cookie: _gh_sess=ewfkYkiQ%2BzOoF%2BgXSJJibxlkn7E19iTFs64tPjprQ1WqIt7eW%2BHEkTf2zne9AnvQ1fvyz%2B5tg4ZahPK%2FDosJwVihqUhIS%2Btc%2FxH%2Bo9ACce6v2JuJpyBPkRLJ0OzSXnPLybGqGPCqoJfpGtqwtsEai3RKNaneZFhqu%2BHHQpud1xeOKWzHczvPwHJtCCVE9GlV9s8jVUohUs0NcSrX%2BGvvP1J2ybIuFG96rv4%2FhAw4KslbAMQkgHtZQp8TbRu%2FpgW7cVHenGmbeSMuAlIn9QUKcQ%3D%3D--LXJgwQr5ik0%2FG5Ho--YlawTZzrLUHoJozO2T7NlA%3D%3D; path=/; HttpOnly; secure; SameSite=Lax
+set-cookie: _octo=GH1.1.468673513.1798026747; expires=Thu, 23 Dec 2027 11:52:27 GMT; domain=.github.com; path=/; secure; SameSite=Lax
+set-cookie: logged_in=no; expires=Thu, 23 Dec 2027 11:52:27 GMT; domain=.github.com; path=/; HttpOnly; secure; SameSite=Lax
+x-github-request-id: A9B6:A562D:412FFFF:607F6A4:6B2BB5FB
+x-github-edge-region: southeastasia
 
-
-
-
-reddit.com
+wikipedia.org
 HTTP/2 301 
-date: Sun, 20 Dec 2026 15:39:39 GMT
-content-type: text/html
-content-length: 239
-location: https://www.daraz.com.np/
-x-frame-options: SAMEORIGIN
-x-content-type-options: nosniff
-content-security-policy: default-src 'self' *.daraz.com.np *.slatic.net *.lazcdn.com *.alicdn.com
-x-permitted-cross-domain-policies: master-only
-referrer-policy: no-referrer-when-downgrade
-server: Tengine/Aserver
-eagleeye-traceid: 21010c8d17977811799912022e83e4
-strict-transport-security: max-age=31536000
-timing-allow-origin: *
-
-
-hamropatro.com
-HTTP/2 301 
-date: Sun, 20 Dec 2026 15:39:57 GMT
-content-type: text/html
-content-length: 239
-location: https://www.daraz.com.np/
-x-frame-options: SAMEORIGIN
-x-content-type-options: nosniff
-content-security-policy: default-src 'self' *.daraz.com.np *.slatic.net *.lazcdn.com *.alicdn.com
-x-permitted-cross-domain-policies: master-only
-referrer-policy: no-referrer-when-downgrade
-server: Tengine/Aserver
-eagleeye-traceid: 2101409017977811973386082ef10d
-strict-transport-security: max-age=31536000
-timing-allow-origin: *
-
-chatgpt.com
-HTTP/2 301 
-date: Sun, 20 Dec 2026 15:40:12 GMT
-content-type: text/html
-content-length: 239
-location: https://www.daraz.com.np/
-x-frame-options: SAMEORIGIN
-x-content-type-options: nosniff
-content-security-policy: default-src 'self' *.daraz.com.np *.slatic.net *.lazcdn.com *.alicdn.com
-x-permitted-cross-domain-policies: master-only
-referrer-policy: no-referrer-when-downgrade
-server: Tengine/Aserver
-eagleeye-traceid: 2101442a17977812120482385e9f63
-strict-transport-security: max-age=31536000
-timing-allow-origin: *
+date: Tue, 22 Dec 2026 22:26:50 GMT
+server: mw-web.eqiad.main-64bc6d7cd-952xg
+location: https://www.wikipedia.org/
+content-length: 274
+content-type: text/html; charset=iso-8859-1
+age: 48350
+vary: X-Forwarded-Proto
+x-cache: cp5017 miss, cp5017 hit/314600
+x-cache-status: hit-front
+strict-transport-security: max-age=106384710; includeSubDomains; preload
+report-to: { "group": "wm_nel", "max_age": 604800, "endpoints": [{ "url": "https://intake-logging.wikimedia.org/v1/events?stream=w3c.reportingapi.network_error&schema_uri=/w3c/reportingapi/network_error/1.0.0" }] }
+nel: { "report_to": "wm_nel", "max_age": 604800, "failure_fraction": 0.05, "success_fraction": 0.0}
+set-cookie: WMF-Last-Access=23-Dec-2026;Path=/;HttpOnly;secure;Expires=Sun, 24 Jan 2027 00:00:00 GMT
+set-cookie: WMF-Last-Access-Global=23-Dec-2026;Path=/;Domain=.wikipedia.org;HttpOnly;secure;Expires=Sun, 24 Jan 2027 00:00:00 GMT
+x-client-ip: 103.148.23.155
+set-cookie: GeoIP=NP:::28.00:84.00:v4; Path=/; secure; Domain=.wikipedia.org
+set-cookie: NetworkProbeLimit=0.001;Path=/;Secure;SameSite=None;Max-Age=3600
+set-cookie: WMF-Uniq=ECWIo5myAjPN8FqbBysyhQQ_AAAAAFvdBMXWwU_jxUFhxSIcg9i48G3VzWUyPzvy;Domain=.wikipedia.org;Path=/;HttpOnly;secure;SameSite=None;Expires=Thu, 23 Dec 2027 00:00:00 GMT
+x-request-id: 4af797ae-3751-4314-80ca-164f771414c1
+x-analytics: 
+server-timing: cache;desc="hit-front", host;desc="cp5017",co_id;desc="5D84ABAF90BDFC3BEA10CFBC04921D787164F1FD"
 
