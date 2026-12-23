@@ -48,4 +48,4 @@ During Week 1, I learned how DNS works, how to inspect HTTP
 headers and how to use curl to communicate with websites.
 I also learned how to manage my work using Git and GitHub.
 
-My favorite tool is Git.
+My favorite tool is WSL.
